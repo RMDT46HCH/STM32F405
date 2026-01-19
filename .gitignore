@@ -1,0 +1,64 @@
+# Build outputs
+build/
+cmake-build-*/
+_build/
+
+# Compiler generated files
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Debug and release folders
+Debug/
+Release/
+debug/
+release/
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# C/C++ cache/options
+*.aps
+*.ncb
+*.opendb
+*.sdf
+*.suio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Other common build systems
+Makefile
+Makefile.in
+.libs/
+.deps/
+
+# Segger RTT and other logs
+*.log
+logs/
+
+# Custom ignore rules
+.DS_Store
+Thumbs.db
