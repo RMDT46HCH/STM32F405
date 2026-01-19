@@ -62,3 +62,37 @@ logs/
 # Custom ignore rules
 .DS_Store
 Thumbs.db
+
+# C/C++ cache/options
+*.aps
+*.ncb
+*.opendb
+*.sdf
+*.suio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Cache and temporary files
+.cache/
+.clang_complete
+.ccls-cache/
+
+# Object and executable files
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
